@@ -1,0 +1,78 @@
+[
+    {
+        "title": "Django_issue_Tracker",
+        "description": "A futuristic GPT-powered chatbot UI with glowing neon design. Built with React and Node.js.",
+        "github": "https://github.com/Yash-231-hue/Backend_project2.git",
+        "image": "static/css/images/image.png",
+        "technologies": ["Django", "PostgreSQL", "REST API"],
+        "live_demo": "--",
+        "category": "Projects"
+    },
+    {
+        "title": "Clinic Database Management",
+        "description": "A 3D data dashboard built using Flask + Three.js visualizations. Interactive charts and real-time data.",
+        "github": "https://github.com/Yash-231-hue/Flask-App.git",
+        "image": "static/css/images/Screenshot 2026-01-14 141047.png",
+        "technologies": ["Flask", "React.js", "jinja2", "MySql"],
+        "live_demo": "--",
+        "category": "Projects"
+    },
+    {
+        "title": "Product Management System(RBAC)",
+        "description": ".",
+        "github": "https://github.com/Yash-231-hue/Backend_project1.git",
+        "image": "static/css/images/Screenshot 2025-11-26 115909.png",
+        "technologies": ["React.js", "Node.js", "MongoDB","Express.js"],
+        "live_demo": "--",
+        "category": "Projects"
+    },
+    {
+        "title": "pdf_to_docx",
+        "description": ".",
+        "github": "https://github.com/Yash-231-hue/pdf_to_docx.git",
+        "image": "https://via.placeholder.com/400x250/ffff00/000000?text=Portfolio+2.0",
+        "technologies": ["Django", "Python"],
+        "live_demo": "--",
+        "category": "Projects"
+    },
+    {
+        "title": "Bug Report",
+        "description": "A slideshow presentation on bug reporting best practices.",
+        "image": "static/css/images/OKP5E60.jpg",
+        "link": "--",
+        "technologies": ["github_reports", "screenshots"],
+        "category": "Presentations",
+        "github": "https://github.com/Yash-231-hue/unknown_bug_report_2025.git",
+        "live_demo": "--"
+    },
+    {
+        "title": "Hack The Box Lab Slideshow",
+        "description": "Slideshow detailing walkthroughs for Hack The Box labs.",
+        "image": "static/css/images/wp11258431-hack-the-box-wallpapers.jpg",
+        "link": "https://github.com/Yash-231-hue/oxHTB.git",
+        "Concepts": ["Privilage escalation", "Exploitation"],
+        "category": "Labs",
+        "github": "https://github.com/Yash-231-hue/oxHTB.git",
+        "live_demo": "--"
+    },
+    {
+        "title": "Try Hack Me",
+        "description": "A leaderboard showcasing top performers in various labs.",
+        "image": "static/css/images/Tryhackme--Streamline-Simple-Icons.svg",
+        "link": "https://example.com/labs-leaderboard",
+        "Remainder": ["Maybe temporarily blocked"],
+        "category": "Labs",
+        "github": "https://github.com/Yash-231-hue/THM.git",
+        "live_demo": "--"
+    },
+    {
+        "title": "Blog and other Reports",
+        "description": "Slideshow on research findings and methodologies.",
+        "image": "static/css/images/OKP5E60.jpg",
+        "link": "https://example.com/research-slideshow",
+        "technologies": ["github", "Research"],
+        "category": "Presentations",
+        "github": "https://github.com/Yash-231-hue/blog_on_github.git",
+        "live_demo": "--"
+    }
+]
